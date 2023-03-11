@@ -17,7 +17,7 @@ All utility classes need "Util" appended at the end of the name.
 Methods need to be as short as possible, but not too short that it becomes hard to understand their purpose. Shortening words like "arbitrary" -> "arb" should not be done, but shortening words with common abbreviations like "Feed Forward" -> "FF" is fine.
 
 ## Motors
-Motor names need to describe the purpose of the motor and should ideally be under 3 words. Motors should have a shortened class name prefixed to them. If a group of motors is being run synchronously, the main motor should be suffixed with "A" and the next motors should follow the alphabet. A couple of examples are `ArmCascade`, `ArmJointA`, `ArmJointB`, etc.
+Motor names need to describe the purpose of the motor and should ideally be under 3 words. Motors should have a shortened class name prefixed to them and "Motor" as a suffix. If a group of motors is being run synchronously, the main motor should be suffixed with "A" and the next motors should follow the alphabet. A couple of examples are `ArmCascadeMotor`, `ArmJointMotorA`, `ArmJointMotorB`, etc.
 
 ## Buttons and Sensors
 Button variable names need to be as short as possible, but not too short that it becomes hard to understand their purpose. Shortening words like "arbitrary" -> "arb" should not be done, but shortening words with common abbreviations like "Feed Forward" -> "FF" is fine.
