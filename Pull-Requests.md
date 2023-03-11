@@ -1,6 +1,6 @@
-Create separate pull requests for each new feature, or modified feature.
+Create small PR's often (Ideally separate pull requests for each new feature, or modified feature).
 
-DO NOT CREATE MASSIVE PR's AS THEY ARE HARD TO REVIEW
+**DO NOT CREATE MASSIVE PR's AS THEY ARE HARD TO REVIEW**
 
 Open the pull request early, even before you are done with the feature, in order to get early feedback on what you've written so far. You can indicate in the PR description that the code is not ready to be merged, and let the approver know when it is.
 
