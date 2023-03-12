@@ -1,13 +1,13 @@
 # Pull Requests
 
-#### When to PR/How to PR
+## When to PR/How to PR
 Create small PR's often (Ideally separate pull requests for each new feature, or modified feature).
 
 **DO NOT CREATE MASSIVE PR's AS THEY ARE HARD TO REVIEW**
 
 Open the pull request early, even before you are done with the feature, in order to get early feedback on what you've written so far. You can indicate in the PR description that the code is not ready to be merged, and let the approver know when it is.
 
-#### PR Rules
+## PR Rules
 
 Before a PR can be merged into Dev , it must have the following characteristics:
 1. Follow the Google Java Style Guide
