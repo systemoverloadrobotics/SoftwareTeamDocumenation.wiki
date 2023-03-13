@@ -1,4 +1,4 @@
-#Getting Started
+# Getting Started
 
 ### Setup VSCode for Robot Code
 Install latest version of WPILIB VSCode(Once a year)
