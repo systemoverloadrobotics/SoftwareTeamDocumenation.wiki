@@ -1,10 +1,10 @@
 **Subject to Change**
 
-src/
+```src/
 ├─ main/
 │  ├─ java/
 │  │  ├─ frc/
 │  │  │  ├─ robot/
 │  │  │  │  ├─ commands/
 │  │  │  │  ├─ subsystems/
-paths/
+paths/```
